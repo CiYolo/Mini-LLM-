@@ -1,0 +1,204 @@
+Folder PATH listing for volume 新加卷
+Volume serial number is B0B7-E258
+F:.
+│   .gitattributes
+│   .gitignore
+│   HELP.md
+│   mvnw
+│   mvnw.cmd
+│   pom.xml
+│   project_tree.txt
+│   qodana.yaml
+│   README.md
+│   项目代码合集.txt
+│   
+├───.idea
+│   │   .gitignore
+│   │   compiler.xml
+│   │   dataSources.local.xml
+│   │   dataSources.xml
+│   │   encodings.xml
+│   │   IntelliLang.xml
+│   │   jarRepositories.xml
+│   │   misc.xml
+│   │   workspace.xml
+│   │   
+│   └───dataSources
+│       │   5f4ce240-5537-451c-a91b-5149c7840097.xml
+│       │   
+│       └───5f4ce240-5537-451c-a91b-5149c7840097
+│           └───storage_v2
+│               └───_src_
+│                   └───schema
+│                           information_schema.FNRwLQ.meta
+│                           mysql.osA4Bg.meta
+│                           performance_schema.kIw0nw.meta
+│                           sys.zb4BAA.meta
+│                           
+├───.mvn
+│   └───wrapper
+│           maven-wrapper.properties
+│           
+├───src
+│   ├───main
+│   │   ├───java
+│   │   │   └───com
+│   │   │       └───mini
+│   │   │           └───minillmgateway
+│   │   │               │   MiniGatewayLlmApplication.java
+│   │   │               │   
+│   │   │               ├───annotation
+│   │   │               │       RateLimit.java
+│   │   │               │       
+│   │   │               ├───aspect
+│   │   │               │       RateLimitAspect.java
+│   │   │               │       
+│   │   │               ├───config
+│   │   │               │       PasswordEncoderConfig.java
+│   │   │               │       RateLimitConfig.java
+│   │   │               │       RedisConfig.java
+│   │   │               │       WebConfig.java
+│   │   │               │       
+│   │   │               ├───controller
+│   │   │               │       ChatController.java
+│   │   │               │       StatsController.java
+│   │   │               │       StreamController.java
+│   │   │               │       UserController.java
+│   │   │               │       
+│   │   │               ├───dto
+│   │   │               │       ChatRequest.java
+│   │   │               │       ChatResponse.java
+│   │   │               │       Result.java
+│   │   │               │       
+│   │   │               ├───entity
+│   │   │               │       RequestLog.java
+│   │   │               │       User.java
+│   │   │               │       
+│   │   │               ├───exception
+│   │   │               │       RateLimitException.java
+│   │   │               │       
+│   │   │               ├───handler
+│   │   │               │       GlobalExceptionHandler.java
+│   │   │               │       
+│   │   │               ├───interceptor
+│   │   │               │       JwtInterceptor.java
+│   │   │               │       
+│   │   │               ├───repository
+│   │   │               │       RequestLogRepository.java
+│   │   │               │       UserRepository.java
+│   │   │               │       
+│   │   │               ├───service
+│   │   │               │   │   CacheStatsService.java
+│   │   │               │   │   ChatService.java
+│   │   │               │   │   RateLimitService.java
+│   │   │               │   │   RouterService.java
+│   │   │               │   │   StreamChatService.java
+│   │   │               │   │   UserService.java
+│   │   │               │   │   
+│   │   │               │   └───model
+│   │   │               │       │   ModelService.java
+│   │   │               │       │   
+│   │   │               │       └───impl
+│   │   │               │               NewModelService.java
+│   │   │               │               OldModelService.java
+│   │   │               │               
+│   │   │               └───util
+│   │   │                       JwtUtil.java
+│   │   │                       TextChunker.java
+│   │   │                       
+│   │   └───resources
+│   │       │   application.properties
+│   │       │   
+│   │       ├───lua
+│   │       │       rate_limit.lua
+│   │       │       
+│   │       ├───static
+│   │       └───templates
+│   └───test
+│       └───java
+│           └───com
+│               └───mini
+│                   └───minillmgateway
+│                           MiniGatewayLlmApplicationTests.java
+│                           
+└───target
+    ├───classes
+    │   │   application.properties
+    │   │   
+    │   ├───com
+    │   │   └───mini
+    │   │       └───minillmgateway
+    │   │           │   MiniGatewayLlmApplication.class
+    │   │           │   
+    │   │           ├───annotation
+    │   │           │       RateLimit.class
+    │   │           │       
+    │   │           ├───aspect
+    │   │           │       RateLimitAspect.class
+    │   │           │       
+    │   │           ├───config
+    │   │           │       PasswordEncoderConfig.class
+    │   │           │       RateLimitConfig.class
+    │   │           │       RedisConfig.class
+    │   │           │       WebConfig.class
+    │   │           │       
+    │   │           ├───controller
+    │   │           │       ChatController.class
+    │   │           │       StatsController.class
+    │   │           │       StreamController.class
+    │   │           │       UserController.class
+    │   │           │       
+    │   │           ├───dto
+    │   │           │       ChatRequest.class
+    │   │           │       ChatResponse.class
+    │   │           │       Result.class
+    │   │           │       
+    │   │           ├───entity
+    │   │           │       RequestLog.class
+    │   │           │       User.class
+    │   │           │       
+    │   │           ├───exception
+    │   │           │       RateLimitException.class
+    │   │           │       
+    │   │           ├───handler
+    │   │           │       GlobalExceptionHandler.class
+    │   │           │       
+    │   │           ├───interceptor
+    │   │           │       JwtInterceptor.class
+    │   │           │       
+    │   │           ├───repository
+    │   │           │       RequestLogRepository.class
+    │   │           │       UserRepository.class
+    │   │           │       
+    │   │           ├───service
+    │   │           │   │   CacheStatsService.class
+    │   │           │   │   ChatService.class
+    │   │           │   │   RateLimitService.class
+    │   │           │   │   RouterService.class
+    │   │           │   │   StreamChatService.class
+    │   │           │   │   UserService.class
+    │   │           │   │   
+    │   │           │   └───model
+    │   │           │       │   ModelService.class
+    │   │           │       │   
+    │   │           │       └───impl
+    │   │           │               NewModelService.class
+    │   │           │               OldModelService.class
+    │   │           │               
+    │   │           └───util
+    │   │                   JwtUtil.class
+    │   │                   TextChunker.class
+    │   │                   
+    │   └───lua
+    │           rate_limit.lua
+    │           
+    ├───generated-sources
+    │   └───annotations
+    ├───generated-test-sources
+    │   └───test-annotations
+    └───test-classes
+        └───com
+            └───mini
+                └───minillmgateway
+                        MiniGatewayLlmApplicationTests.class
+                        
