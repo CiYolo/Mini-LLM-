@@ -156,7 +156,11 @@ spring.datasource.password=自定义数据库密码
 ## 开源许可
 本项目基于 MIT License 开源协议。
 
-
+![Java](https://img.shields.io/badge/Java-17-blue)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.7.14-brightgreen)
+![Redis](https://img.shields.io/badge/Redis-缓存-red)
+![JWT](https://img.shields.io/badge/JWT-认证-orange)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 
 
